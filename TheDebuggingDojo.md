@@ -16,7 +16,7 @@ Bienvenido a la wiki de TheDebuggingDojo, este repositorio es desarrollado como 
 
 1. **Clona el repositorio**:
     ```bash
-    git clone https://github.com/usuario/repositorio.git
+    git clone https://github.com/PowerSystem2024/TheDebuggingDojo.git
     ```
 
 2. **Instala las dependencias**:
