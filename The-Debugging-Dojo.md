@@ -1,4 +1,3 @@
-## The Debugging Dojo
 
 Bienvenido a la wiki de TheDebuggingDojo, este repositorio es desarrollado como parte de la Tecnicatura Universitaria en Programación, en el cual iremos compartiendo nuestro progreso y futuros proyectos.
 
